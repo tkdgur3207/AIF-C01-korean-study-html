@@ -1,0 +1,730 @@
+[
+ {
+  "exam": 3,
+  "num": 5,
+  "q": "5. 회사가 자연어 처리(NLP)를 사용하여 기계 번역 모델을 평가하려고 합니다. 생성된 번역이 전문 번역가가 작성한 참조 번역과 얼마나 유사한지를 측정하는 데 특화된 지표는 무엇입니까?",
+  "options": [
+   "ROUGE",
+   "BLEU (Bilingual Evaluation Understudy)",
+   "정확도 (Accuracy)",
+   "F1 점수"
+  ],
+  "answer": 1,
+  "explanation": "BLEU 점수는 기계 번역 텍스트의 품질을 평가하는 대표적인 지표로, 생성된 텍스트와 사람이 작성한 고품질 참조 텍스트 간의 n-gram 일치도를 측정합니다. (ROUGE는 주로 요약에 사용됩니다.)"
+ },
+ {
+  "exam": 3,
+  "num": 16,
+  "q": "16. Amazon Polly를 사용하여 텍스트를 음성으로 변환할 때, 회사 이름인 'AWS'를 '아마존 웹 서비스'로 발음하게 하거나, 약어나 특수 기호의 발음 방식을 사용자 정의할 수 있는 기능은 무엇입니까?",
+  "options": [
+   "SSML (Speech Synthesis Markup Language)",
+   "Lexicons (어휘집)",
+   "Neural TTS",
+   "Custom Voice"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Polly의 어휘집(Lexicons) 기능, 특히 발음 어휘집(Pronunciation Lexicons)을 사용하면 약어, 외래어, 특수 문자 등 특정 단어의 기본 발음을 무시하고 사용자가 지정한 방식으로 발음하도록 맞춤 설정할 수 있습니다."
+ },
+ {
+  "exam": 3,
+  "num": 18,
+  "q": "18. 비지도 학습(Unsupervised Learning) 알고리즘이 주로 사용되는 문제 유형은 다음 중 어느 것입니까?",
+  "options": [
+   "미래의 주택 가격 예측 (회귀)",
+   "이메일이 스팸인지 정상인지 분류 (분류)",
+   "의료 영상에서 종양의 정확한 위치 찾기 (객체 탐지)",
+   "신용 카드 결제 데이터에서 정상 패턴과 다른 이상 거래 탐지 (이상 탐지)"
+  ],
+  "answer": 3,
+  "explanation": "비지도 학습은 정답(레이블)이 없는 데이터에서 데이터의 고유한 구조, 패턴 또는 군집을 찾습니다. 고객 세분화(Clustering)나 정상 패턴을 벗어난 데이터를 찾는 이상 탐지(Anomaly Detection)가 대표적인 사례입니다."
+ },
+ {
+  "exam": 3,
+  "num": 22,
+  "q": "22. 생성형 AI 모델 기반의 코딩 어시스턴트(예: Amazon Q Developer)를 사용할 때 나타날 수 있는 보안 취약성을 완화하기 위해 사용할 수 있는 AI 기반의 정적 애플리케이션 보안 테스트(SAST) 도구는 무엇입니까?",
+  "options": [
+   "AWS WAF",
+   "Amazon Inspector",
+   "Amazon CodeGuru Security",
+   "AWS Security Hub"
+  ],
+  "answer": 2,
+  "explanation": "Amazon CodeGuru Security는 기계 학습을 활용하여 작성된 소스 코드 내에서 OWASP Top 10, 하드코딩된 자격 증명, 리소스 누수 등 코드의 논리적 취약점을 찾아내고 수정 권장 사항을 제공하는 보안 테스트 도구입니다."
+ },
+ {
+  "exam": 3,
+  "num": 26,
+  "q": "26. 사용자가 Amazon Lex로 구축된 챗봇을 사용할 때, 백엔드에서 AWS Lambda 함수를 연결하는 주된 이유는 무엇입니까?",
+  "options": [
+   "음성을 텍스트로 변환하기 위해",
+   "데이터베이스 조회, 계산 수행 등 비즈니스 로직을 실행하여 봇의 응답을 완료하기 위해",
+   "자연어 이해(NLU) 정확도를 높이기 위해",
+   "대화 로그를 S3에 저장하기 위해"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Lex에서 봇이 사용자 의도(인텐트)를 파악하고 데이터를 수집한 후, 실제 항공편 예약, 데이터베이스 정보 조회 등의 실행(Fulfillment) 로직을 처리하려면 AWS Lambda 함수를 호출해야 합니다."
+ },
+ {
+  "exam": 3,
+  "num": 27,
+  "q": "27. 머신 러닝 훈련 세트를 준비할 때, 데이터의 양이 부족하여 발생할 수 있는 과대적합(Overfitting)을 방지하기 위해 기존 이미지의 회전, 뒤집기, 자르기 등을 통해 인위적으로 훈련 데이터의 크기와 다양성을 늘리는 기법은?",
+  "options": [
+   "데이터 마스킹 (Data Masking)",
+   "데이터 드리프트 (Data Drift)",
+   "데이터 증강 (Data Augmentation)",
+   "데이터 정규화 (Data Normalization)"
+  ],
+  "answer": 2,
+  "explanation": "데이터 증강(Data Augmentation)은 원본 데이터에 약간의 변형을 가하여 새로운 훈련 샘플을 생성함으로써 모델이 더 다양한 패턴을 학습하고 일반화 능력을 키우게 하는 기법입니다."
+ },
+ {
+  "exam": 4,
+  "num": 1,
+  "q": "1. 기계 학습에서 새로운 콘텐츠(텍스트, 이미지)를 만들어내는 '생성형 AI(Generative AI)'와 대비하여, 기존 데이터를 바탕으로 스팸 분류나 가격 예측 등의 결정을 내리는 AI 모델을 무엇이라고 부릅니까?",
+  "options": [
+   "판별적 AI (Discriminative AI)",
+   "강화 학습 (Reinforcement Learning)",
+   "비지도 학습 (Unsupervised Learning)",
+   "트랜스포머 (Transformer)"
+  ],
+  "answer": 0,
+  "explanation": "판별적 AI(Discriminative AI)는 데이터의 경계를 학습하여 입력된 데이터가 어느 클래스에 속하는지 분류하거나 값을 예측하는 데 사용되며, 생성형 AI와 대비되는 개념입니다."
+ },
+ {
+  "exam": 4,
+  "num": 6,
+  "q": "6. Amazon Kendra를 사용하여 지능형 검색 시스템을 구축할 때, 데이터가 Amazon S3, SharePoint, Salesforce 등 여러 곳에 분산되어 있습니다. 데이터를 수동으로 복사하지 않고 이러한 소스에서 자동으로 데이터를 동기화하고 인덱싱하는 기능은 무엇입니까?",
+  "options": [
+   "Kendra Data Sync",
+   "Kendra Connectors",
+   "AWS Glue Crawlers",
+   "Amazon Macie"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Kendra Connectors(기본 제공 커넥터)를 사용하면 수많은 인기 있는 엔터프라이즈 데이터 소스에 쉽게 연결하여 문서와 콘텐츠를 자동으로 인덱싱할 수 있습니다."
+ },
+ {
+  "exam": 4,
+  "num": 9,
+  "q": "9. Amazon Personalize에서 특정 추천 사용 사례(예: '사용자를 위한 추천', '비슷한 항목', '인기 항목')에 맞게 구성된 머신 러닝 알고리즘의 사전 패키지된 버전을 무엇이라고 부릅니까?",
+  "options": [
+   "데이터 세트 그룹 (Dataset Group)",
+   "솔루션 (Solution)",
+   "레시피 (Recipe)",
+   "캠페인 (Campaign)"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Personalize에서 레시피(Recipe)는 특정 사용 사례를 위해 설계된 머신 러닝 알고리즘을 의미하며, 이를 훈련시키면 솔루션 버전이 생성됩니다."
+ },
+ {
+  "exam": 4,
+  "num": 11,
+  "q": "11. 이메일 스팸 필터 분류기에서, 실제로는 '정상(비 스팸)'인 이메일을 모델이 '스팸'으로 잘못 분류하는 오류를 통계적 용어로 무엇이라고 합니까?",
+  "options": [
+   "참 양성 (True Positive)",
+   "위음성 / 가짜 음성 (False Negative)",
+   "참 음성 (True Negative)",
+   "위양성 / 가짜 양성 (False Positive)"
+  ],
+  "answer": 3,
+  "explanation": "위양성(False Positive, 제1종 오류)은 실제로 발생하지 않은 사건(정상)을 모델이 발생했다고(스팸) 잘못 예측하는 것을 말합니다."
+ },
+ {
+  "exam": 4,
+  "num": 12,
+  "q": "12. 의료 진단 AI 모델에서, 환자가 실제로 '암'에 걸렸으나 모델이 '정상(질병 없음)'으로 잘못 예측하는 치명적인 오류는 다음 중 무엇입니까?",
+  "options": [
+   "위양성 (False Positive)",
+   "위음성 / 가짜 음성 (False Negative)",
+   "정밀도 오류 (Precision Error)",
+   "교차 검증 실패 (Cross-validation Failure)"
+  ],
+  "answer": 1,
+  "explanation": "위음성(False Negative, 제2종 오류)은 실제 긍정(암 환자)을 부정(정상)으로 잘못 예측하는 것입니다. 의료 분야에서는 이 위음성을 최소화(재현율 극대화)하는 것이 가장 중요합니다."
+ },
+ {
+  "exam": 4,
+  "num": 14,
+  "q": "14. 기계 학습 파이프라인에서 데이터를 분석, 변환, 정제하는 준비 작업(Data Preparation)은 많은 시간이 소요됩니다. 코딩 없이 시각적 인터페이스를 통해 데이터를 탐색하고 수백 개의 기본 변환 기능을 제공하는 SageMaker 기능은?",
+  "options": [
+   "SageMaker Canvas",
+   "SageMaker Data Wrangler",
+   "SageMaker Autopilot",
+   "SageMaker Feature Store"
+  ],
+  "answer": 1,
+  "explanation": "Amazon SageMaker Data Wrangler는 기계 학습을 위한 데이터 준비에 소요되는 시간을 몇 주에서 몇 분으로 줄여주는 시각적 데이터 준비 도구입니다."
+ },
+ {
+  "exam": 4,
+  "num": 15,
+  "q": "15. 환자와 의사 간의 진료 대화를 분석하여 핵심 의학 용어를 추출하고, 예비 임상 노트(진료 기록)를 자동으로 생성하여 의료 전문가의 문서화 시간을 줄여주는 생성형 AI 기반 서비스는?",
+  "options": [
+   "Amazon HealthLake",
+   "Amazon Transcribe Medical",
+   "AWS HealthScribe",
+   "Amazon Comprehend Medical"
+  ],
+  "answer": 2,
+  "explanation": "AWS HealthScribe는 생성형 AI를 사용하여 환자와 임상의 간의 대화를 기반으로 탄탄한 임상 노트를 자동으로 초안 작성해 주는 의료용 서비스입니다."
+ },
+ {
+  "exam": 4,
+  "num": 16,
+  "q": "16. 분류 모델(Classification Model)의 성능을 시각적으로 평가할 때, 모델의 예측값(양성/음성)과 실제 정답(양성/음성)의 교차표를 그려 참 양성, 참 음성, 위양성, 위음성의 개수를 한눈에 파악할 수 있게 해주는 표는 무엇입니까?",
+  "options": [
+   "혼동 행렬 / 오차 행렬 (Confusion Matrix)",
+   "상관관계 행렬 (Correlation Matrix)",
+   "산점도 (Scatter Plot)",
+   "학습 곡선 (Learning Curve)"
+  ],
+  "answer": 0,
+  "explanation": "혼동 행렬(Confusion Matrix)은 분류 모델이 어디에서 헷갈리고 있는지(어떤 클래스를 주로 오분류하는지)를 상세히 보여주는 평가 도구입니다."
+ },
+ {
+  "exam": 4,
+  "num": 18,
+  "q": "18. 기계 학습 모델을 배포할 때, 실시간으로 즉시 응답이 필요한 애플리케이션(예: 추천 시스템, 자율 주행)이 아니라, 대규모 데이터 세트를 한 번에 오프라인으로 처리하고 결과를 저장소(S3 등)에 저장하는 데 적합한 추론(Inference) 유형은?",
+  "options": [
+   "실시간 추론 (Real-time Inference)",
+   "서버리스 추론 (Serverless Inference)",
+   "비동기 추론 (Asynchronous Inference)",
+   "배치 변환 / 추론 (Batch Transform)"
+  ],
+  "answer": 3,
+  "explanation": "배치 변환(Batch Transform)은 모델 추론 시 지연 시간(Latency)이 중요하지 않고 대용량 데이터를 일괄적으로 처리해야 할 때 비용 효율적으로 사용하는 방법입니다."
+ },
+ {
+  "exam": 4,
+  "num": 21,
+  "q": "21. 회사 내부 채팅 시스템을 통해 민감한 텍스트를 처리할 때, 사용자가 입력한 메시지에서 여권 번호, 신용카드 번호 등의 개인 식별 정보(PII)를 자동으로 찾아내어 별표(***)나 다른 문자로 숨겨주는 기능(Redaction)을 제공하는 서비스는?",
+  "options": [
+   "Amazon Macie",
+   "AWS Secrets Manager",
+   "Amazon Comprehend PII",
+   "Amazon GuardDuty"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Comprehend는 문서 및 텍스트 텍스트 내에서 PII 엔터티를 식별하고, 원할 경우 이를 자동으로 삭제하거나 마스킹(Redaction)하는 기능을 실시간 및 비동기 방식으로 제공합니다."
+ },
+ {
+  "exam": 4,
+  "num": 22,
+  "q": "22. 기계 학습 파이프라인에서 모델이 데이터의 노이즈(불필요한 세부 패턴)까지 너무 완벽하게 학습하는 과대적합(Overfitting)을 방지하기 위한 기술 중 하나로, 검증 세트(Validation Set)의 손실(Loss)이 더 이상 감소하지 않고 증가하기 시작할 때 모델 훈련을 강제로 멈추는 기법은?",
+  "options": [
+   "데이터 증강 (Data Augmentation)",
+   "조기 종료 (Early Stopping)",
+   "드롭아웃 (Dropout)",
+   "미세 조정 (Fine-tuning)"
+  ],
+  "answer": 1,
+  "explanation": "조기 종료(Early Stopping)는 에포크(Epoch)를 무한정 진행하지 않고, 모델이 검증 데이터에서 성능이 떨어지기 시작하는 지점(과대적합이 시작되는 지점)에서 훈련을 멈추는 정규화 기법입니다."
+ },
+ {
+  "exam": 4,
+  "num": 24,
+  "q": "24. Amazon S3 버킷에 수천 개의 영문 법률 문서가 저장되어 있습니다. 이 문서들을 실시간 번역이 아닌 오프라인 상태에서 한 번에 한국어로 대량 번역하여 결과를 다른 S3 버킷에 저장하려고 합니다. Amazon Translate의 어떤 기능을 사용해야 합니까?",
+  "options": [
+   "실시간 번역 (Real-time Translation)",
+   "동기식 번역 (Synchronous Translation)",
+   "배치 번역 (Batch Translation)",
+   "사용자 지정 용어집 (Custom Terminology)"
+  ],
+  "answer": 2,
+  "explanation": "대규모 텍스트 모음(Word, PDF, 텍스트 파일 등)을 비동기식으로 한 번에 번역하려면 Amazon Translate의 배치 번역(Batch Translation) 작업을 사용하는 것이 가장 적합하고 비용 효율적입니다."
+ },
+ {
+  "exam": 4,
+  "num": 28,
+  "q": "28. 비즈니스 분석가가 Amazon SageMaker Canvas의 시각적 인터페이스를 사용하여 노코드(No-code)로 모델을 성공적으로 구축했습니다. 이제 이 모델을 데이터 과학 팀이 코드로 세밀하게 검토하고 조정할 수 있도록 하려면 어떤 기능을 사용해야 합니까?",
+  "options": [
+   "SageMaker Model Monitor로 모델을 지속적으로 스캔한다.",
+   "모델 및 관련 코드를 SageMaker Studio 노트북 환경으로 원클릭 공유(내보내기)한다.",
+   "AWS CloudTrail에 감사를 요청한다.",
+   "모델을 Amazon S3 Glacier에 보관한다."
+  ],
+  "answer": 1,
+  "explanation": "SageMaker Canvas는 SageMaker Studio와 원활하게 통합되어 있어, 비즈니스 분석가가 생성한 모델과 코드를 데이터 과학자에게 공유하여 모델 협업 및 프로덕션 배포를 촉진할 수 있습니다."
+ },
+ {
+  "exam": 4,
+  "num": 29,
+  "q": "29. AWS 클라우드의 보안 '공동 책임 모델(Shared Responsibility Model)'에 따라, Amazon Bedrock과 같은 관리형 AI 서비스를 사용할 때 **고객(Customer)**이 전적으로 책임져야 하는 보안 작업은 무엇입니까?",
+  "options": [
+   "Bedrock 파운데이션 모델을 호스팅하는 물리적 서버 하드웨어 유지 관리",
+   "고객 데이터 암호화 설정, 데이터 프라이버시, 및 IAM(자격 증명) 정책 구성",
+   "기본 파운데이션 모델 알고리즘의 편향(Bias) 테스트 및 수정",
+   "모델을 훈련하는 AWS 하이퍼바이저 소프트웨어의 보안 패치"
+  ],
+  "answer": 1,
+  "explanation": "공동 책임 모델에서 AWS는 클라우드 '의' 보안(인프라, 물리적 서버, 네트워크 등)을 책임지고, 고객은 클라우드 '내에서의' 보안(데이터 암호화, IAM 권한, 프롬프트 데이터에 대한 접근 통제)을 책임집니다."
+ },
+ {
+  "exam": 5,
+  "num": 3,
+  "q": "3. 건설 회사가 작업 현장의 안전을 개선하기 위해 비디오 피드를 분석하려고 합니다. 근로자가 헬멧(안전모), 장갑, 마스크 등의 개인 보호 장비(PPE)를 올바르게 착용하고 있는지 자동으로 감지하는 서비스는?",
+  "options": [
+   "Amazon Lookout for Vision",
+   "Amazon Rekognition PPE Detection",
+   "Amazon Macie",
+   "AWS Panorama"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Rekognition은 이미지 및 비디오에서 사람이 개인 보호 장비(Personal Protective Equipment, PPE)를 착용하고 있는지 감지하는 기본 기능을 제공합니다."
+ },
+ {
+  "exam": 5,
+  "num": 4,
+  "q": "4. 사용자가 업로드하는 이미지나 비디오에서 성인물, 폭력성, 혐오 표현 등의 부적절하거나 불쾌감을 주는 콘텐츠를 자동으로 식별하고 필터링하는 기능은?",
+  "options": [
+   "Amazon Comprehend Toxicity",
+   "Amazon Rekognition Content Moderation",
+   "Amazon GuardDuty",
+   "AWS WAF"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Rekognition의 콘텐츠 조정(Content Moderation) 기능은 이미지 및 저장된/실시간 비디오에서 부적절하거나 원치 않는 콘텐츠를 감지하여 사용자 커뮤니티를 안전하게 보호합니다."
+ },
+ {
+  "exam": 5,
+  "num": 5,
+  "q": "5. 콜 센터에서 고객 상담원의 통화 녹음 파일을 분석하여, 통화 중 긍정적/부정적 감정의 변화 추이, 고객이 말을 끊는 횟수(Interruptions), 말하지 않는 침묵 시간(Non-talk time) 등을 추출하는 특화된 서비스는?",
+  "options": [
+   "Amazon Transcribe Call Analytics",
+   "Amazon Connect",
+   "Amazon Lex",
+   "Amazon Translate"
+  ],
+  "answer": 0,
+  "explanation": "Amazon Transcribe Call Analytics는 고객 통화에서 귀중한 인사이트(감정, 발화 비율, 방해, 침묵 등)를 추출하도록 설계된 머신 러닝 기반의 음성 분석 기능입니다."
+ },
+ {
+  "exam": 5,
+  "num": 13,
+  "q": "13. 데이터 준비 단계에서 데이터 세트에 비어 있는 값(Null 또는 결측치)이 많을 때, 이를 제거하지 않고 해당 특성의 평균, 중앙값 또는 다른 기계 학습 알고리즘을 사용하여 빈 값을 합리적으로 채워 넣는 기법을 무엇이라고 합니까?",
+  "options": [
+   "데이터 정규화 (Normalization)",
+   "데이터 대치 (Imputation)",
+   "원-핫 인코딩 (One-hot Encoding)",
+   "이상치 제거 (Outlier Removal)"
+  ],
+  "answer": 1,
+  "explanation": "대치(Imputation)는 데이터의 결측치를 다른 통계적 값(평균 등)으로 채워 넣어, 모델 훈련 시 데이터 손실을 최소화하고 오류를 방지하는 일반적인 전처리 방법입니다."
+ },
+ {
+  "exam": 5,
+  "num": 19,
+  "q": "19. 리뷰 분석 중 '햄버거는 맛있었지만, 직원의 서비스는 매우 불친절했다'라는 문장이 있습니다. 전체 문장의 단순한 감정이 아니라, '햄버거'에 대해서는 긍정, '서비스'에 대해서는 부정이라는 대상별 감정을 세밀하게 분석하는 Amazon Comprehend의 기능은?",
+  "options": [
+   "주제 모델링 (Topic Modeling)",
+   "핵심 구문 추출 (Key Phrase Extraction)",
+   "대상 감정 분석 (Targeted Sentiment Analysis)",
+   "언어 감지 (Language Detection)"
+  ],
+  "answer": 2,
+  "explanation": "대상 감정 분석(Targeted Sentiment Analysis)은 텍스트 내의 특정 엔터티(제품, 서비스, 사람 등)를 식별하고 각 대상에 대한 감정(긍정/부정)을 개별적으로 분류합니다."
+ },
+ {
+  "exam": 5,
+  "num": 27,
+  "q": "27. 클라우드에서 기계 학습 훈련 환경을 빠르게 설정하려고 합니다. PyTorch, TensorFlow 등 주요 딥 러닝 프레임워크와 NVIDIA GPU 드라이버가 사전에 모두 설치되어 있어 EC2 인스턴스에서 즉시 훈련을 시작할 수 있는 기본 이미지는?",
+  "options": [
+   "Amazon Linux 2 Base",
+   "AWS Deep Learning AMI (DLAMI)",
+   "AWS Elastic Beanstalk",
+   "Amazon EKS"
+  ],
+  "answer": 1,
+  "explanation": "AWS Deep Learning AMI(DLAMI)는 기계 학습 종사자가 프레임워크(PyTorch, TensorFlow) 설치나 환경 설정에 시간을 낭비하지 않고 즉시 모델을 개발하고 훈련할 수 있도록 사전 구성된 EC2 가상 머신 이미지입니다."
+ },
+ {
+  "exam": 6,
+  "num": 3,
+  "q": "3. 회사에서 수만 건의 고객 리뷰를 분석하여 회사 고유의 '제품 일련번호(예: XY-1234)'와 '내부 부서명'을 추출하려고 합니다. Amazon Comprehend의 어떤 기능을 사용해야 합니까?",
+  "options": [
+   "핵심 구문 추출 (Key Phrase Extraction)",
+   "사용자 지정 분류 (Custom Classification)",
+   "사용자 지정 엔터티 인식 (Custom Entity Recognition)",
+   "주제 모델링 (Topic Modeling)"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Comprehend의 사용자 지정 엔터티 인식(Custom Entity Recognition)을 사용하면 기본 제공 엔터티(사람, 장소, 날짜 등) 외에 회사의 고유한 부품 번호나 특정 용어를 식별하도록 모델을 훈련시킬 수 있습니다."
+ },
+ {
+  "exam": 6,
+  "num": 5,
+  "q": "5. Amazon Bedrock Agents가 사용자 요청을 수행하기 위해 회사 내부 시스템의 API를 호출(Action Group 실행)하려고 합니다. 에이전트가 어떤 API를 사용할 수 있고 각 파라미터가 무엇인지 이해하도록 제공해야 하는 것은?",
+  "options": [
+   "IAM 사용자 자격 증명",
+   "OpenAPI 스키마 (OpenAPI Schema)",
+   "Amazon S3 버킷 정책",
+   "AWS CloudFormation 템플릿"
+  ],
+  "answer": 1,
+  "explanation": "Bedrock 에이전트에게 Action Group을 정의할 때 OpenAPI 스키마(JSON 또는 YAML 형식)를 제공하여, 에이전트가 호출 가능한 API 엔드포인트, 입력 매개변수 및 반환 형식을 이해하게 합니다."
+ },
+ {
+  "exam": 6,
+  "num": 11,
+  "q": "11. 개발자가 코드를 작성하지 않고 드래그 앤 드롭 방식으로 시각적 캔버스에서 Amazon Lex 챗봇의 대화 흐름(의도, 프롬프트, 응답)을 구축하고 테스트할 수 있게 해주는 기능은?",
+  "options": [
+   "Lex Visual Builder",
+   "SageMaker Canvas",
+   "Amazon QuickSight",
+   "AWS AppSync"
+  ],
+  "answer": 0,
+  "explanation": "Amazon Lex의 Visual Builder는 대화형 트리를 시각적으로 렌더링하여 복잡한 봇 대화 경로를 쉽게 구축하고 협업할 수 있도록 돕는 노코드(No-code) 인터페이스입니다."
+ },
+ {
+  "exam": 6,
+  "num": 19,
+  "q": "19. Amazon Personalize를 사용하여 전자상거래 사이트에 추천 기능을 추가할 때, 사용자가 현재 보고 있는 상품과 유사한 다른 상품들을 추천해 주는 레시피(Recipe) 유형은?",
+  "options": [
+   "User Personalization (사용자 맞춤형)",
+   "Similar Items (유사 항목)",
+   "Personalized Ranking (맞춤형 랭킹)",
+   "Trending Now (현재 인기 항목)"
+  ],
+  "answer": 1,
+  "explanation": "Similar Items(유사 항목 또는 Item-to-Item 유사도) 레시피는 사용자가 특정 아이템 상세 페이지를 보고 있을 때 '이 항목과 비슷한 항목' 또는 '함께 자주 구매하는 항목'을 추천하는 데 사용됩니다."
+ },
+ {
+  "exam": 6,
+  "num": 21,
+  "q": "21. 회사가 수만 장의 영수증과 스캔 문서를 처리해야 합니다. S3에 이미지가 업로드되면, Amazon Textract를 사용하여 텍스트를 추출하고, Amazon Comprehend를 사용하여 추출된 텍스트에서 감정과 비즈니스 엔터티를 파악하는 작업을 순차적으로 자동화하려고 합니다. 이 워크플로를 오케스트레이션(조정)하기 가장 좋은 서버리스 서비스는?",
+  "options": [
+   "AWS CloudFormation",
+   "AWS Step Functions",
+   "Amazon SageMaker Pipelines",
+   "Amazon EMR"
+  ],
+  "answer": 1,
+  "explanation": "AWS Step Functions는 여러 AWS 서비스(Lambda, Textract, Comprehend 등)를 결합하여 상태를 유지하는 다단계 워크플로(서버리스 파이프라인)를 시각적으로 설계하고 실행하는 데 이상적인 오케스트레이션 서비스입니다."
+ },
+ {
+  "exam": 7,
+  "num": 2,
+  "q": "2. 신용카드 사기 탐지 모델을 구축하려고 합니다. 데이터의 99.9%는 정상 거래이고 0.1%만이 사기 거래입니다. 이처럼 클래스 불균형(Class Imbalance)이 심한 데이터를 처리하기 위해 다수 클래스의 데이터를 무작위로 제거하거나 소수 클래스의 데이터를 복제/생성하는 전처리 기법은 무엇입니까?",
+  "options": [
+   "SMOTE (Synthetic Minority Over-sampling Technique) / 리샘플링",
+   "L1/L2 정규화 (Regularization)",
+   "K-평균 군집화 (K-Means Clustering)",
+   "주성분 분석 (PCA)"
+  ],
+  "answer": 0,
+  "explanation": "데이터 불균형을 해결하기 위해 오버샘플링(소수 클래스 증식, 예: SMOTE)이나 언더샘플링(다수 클래스 축소) 등의 리샘플링 기법을 사용하여 모델이 소수 클래스를 충분히 학습하도록 돕습니다."
+ },
+ {
+  "exam": 7,
+  "num": 3,
+  "q": "3. 회사에서 AI 채용 시스템을 도입했습니다. 그러나 훈련 데이터가 과거 10년 동안 합격한 특정 성별과 인종의 지원자 데이터에만 편중되어 있어, AI가 이와 유사한 지원자만 선호하게 되는 문제를 무엇이라고 합니까?",
+  "options": [
+   "확증 편향 (Confirmation Bias)",
+   "선택 편향 (Selection Bias) / 역사적 편향 (Historical Bias)",
+   "생존자 편향 (Survivorship Bias)",
+   "회상 편향 (Recall Bias)"
+  ],
+  "answer": 1,
+  "explanation": "선택 편향이나 역사적 편향은 훈련 데이터 자체가 현실 세계의 다양성을 제대로 반영하지 못하거나, 과거의 사회적 편견이 데이터에 그대로 포함되어 있을 때 발생합니다."
+ },
+ {
+  "exam": 7,
+  "num": 4,
+  "q": "4. Amazon Bedrock을 사용할 때, 고객이 특정 파운데이션 모델(FM)에 대해 온디맨드가 아닌 '프로비저닝된 처리량(Provisioned Throughput)'을 구매하기 위해 약정해야 하는 기간 옵션은 일반적으로 어떻게 됩니까?",
+  "options": [
+   "시간 단위 또는 일 단위 약정",
+   "약정 없이 원할 때 즉시 해지 가능",
+   "1개월 또는 6개월 약정",
+   "최소 3년 약정 필수"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Bedrock에서 안정적인 성능 보장을 위해 프로비저닝된 처리량을 구매할 때, 고객은 1개월 또는 6개월 약정 조건으로 모델 단위를 구매해야 합니다. (사용자 지정 미세 조정 모델의 추론을 위해서도 필요합니다.)"
+ },
+ {
+  "exam": 7,
+  "num": 5,
+  "q": "5. 기계 학습 모델 훈련을 위해 수십만 장의 이미지에 레이블을 지정해야 합니다. 내부 인력이나 크라우드소싱 인력을 관리할 여력이 없을 때, AWS가 선정한 전문가들이 고품질의 데이터 레이블링 워크플로를 대신 관리하고 완료해 주는 완전 관리형 서비스는?",
+  "options": [
+   "Amazon Mechanical Turk",
+   "Amazon SageMaker Ground Truth Plus",
+   "Amazon SageMaker Data Wrangler",
+   "Amazon Textract"
+  ],
+  "answer": 1,
+  "explanation": "SageMaker Ground Truth Plus는 고객이 자체 레이블링 애플리케이션을 구축하거나 인력을 관리할 필요 없이, AWS 관리형 전문 인력을 통해 고품질 훈련 데이터를 턴키 방식으로 제공하는 서비스입니다."
+ },
+ {
+  "exam": 7,
+  "num": 8,
+  "q": "8. 다음 중 기계 학습에서 '회귀(Regression)' 알고리즘을 사용하여 해결하기에 가장 적합한 문제는 무엇입니까?",
+  "options": [
+   "주어진 이미지가 고양이인지 강아지인지 판별",
+   "내일의 온도나 특정 주택의 판매 가격을 연속적인 수치로 예측",
+   "수만 명의 고객을 구매 패턴에 따라 3개의 유사한 그룹으로 세분화",
+   "신용 카드 결제가 정상인지 사기인지 판별"
+  ],
+  "answer": 1,
+  "explanation": "회귀(Regression)는 분류(Classification)와 달리 온도, 가격, 매출액 등과 같이 '연속적인 숫자 값'을 예측하는 지도 학습 알고리즘입니다."
+ },
+ {
+  "exam": 7,
+  "num": 10,
+  "q": "10. 다중 클래스 분류 신경망 모델(예: 개, 고양이, 새 분류)의 맨 마지막 출력층(Output Layer)에서 주로 사용되며, 모델의 출력값을 0과 1 사이의 확률 값으로 변환하고 모든 클래스의 확률 합을 1로 만들어 주는 활성화 함수는?",
+  "options": [
+   "ReLU",
+   "Sigmoid",
+   "Softmax",
+   "Tanh"
+  ],
+  "answer": 2,
+  "explanation": "Softmax 함수는 신경망의 여러 출력값을 정규화하여 각 클래스에 속할 상대적 '확률'로 변환해 주므로 다중 클래스 분류 문제의 최종 출력층에 널리 사용됩니다. (Sigmoid는 이진 분류에 주로 쓰임)"
+ },
+ {
+  "exam": 7,
+  "num": 11,
+  "q": "11. 전자 상거래 회사가 Amazon Personalize를 도입하려고 합니다. 사용자의 개별적인 취향을 반영하여 홈페이지에서 '당신을 위한 추천 상품' 목록을 표시하는 데 가장 적합한 레시피(Recipe)는 무엇입니까?",
+  "options": [
+   "Similar Items",
+   "Trending Now",
+   "User Personalization",
+   "Personalized Ranking"
+  ],
+  "answer": 2,
+  "explanation": "User Personalization 레시피는 사용자의 과거 상호 작용, 실시간 행동 및 항목 메타데이터를 기반으로 특정 사용자에게 맞춤형 항목을 추천하는 핵심 기능입니다."
+ },
+ {
+  "exam": 7,
+  "num": 20,
+  "q": "20. 머신 러닝 이진 분류 모델(예: 스팸/정상 분류)의 성능을 평가할 때, 분류 임계값(Threshold)의 변화에 따른 '참 양성 비율(TPR)'과 '위양성 비율(FPR)' 간의 성능 곡선을 나타내며, 곡선 아래의 면적이 1에 가까울수록 좋은 모델로 평가하는 지표는?",
+  "options": [
+   "혼동 행렬 (Confusion Matrix)",
+   "AUC-ROC 곡선",
+   "F1 점수 (F1 Score)",
+   "평균 제곱 오차 (MSE)"
+  ],
+  "answer": 1,
+  "explanation": "ROC 곡선 아래 면적(AUC)은 이진 분류기가 긍정 클래스와 부정 클래스를 얼마나 잘 구별할 수 있는지를 나타내는 성능 측정치로, 다양한 임계값에서 모델의 성능을 종합적으로 평가합니다."
+ },
+ {
+  "exam": 7,
+  "num": 22,
+  "q": "22. 컴퓨터 비전을 사용하여 온프레미스 시설, 식당 등에서 직원들이 손을 씻었는지, 세니타이저를 사용했는지 등의 위생 절차와 동작을 추적할 수 있도록 사전 훈련된 기능/서비스는?",
+  "options": [
+   "Amazon Monitron",
+   "Amazon Lookout for Vision",
+   "Amazon Rekognition",
+   "AWS HealthScribe"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Rekognition은 이미지와 비디오를 분석하며, 안전 보건 요구 사항에 맞게 동작 감지, 얼굴 인식, PPE(개인 보호 장비) 감지 기능을 결합하여 사용할 수 있습니다."
+ },
+ {
+  "exam": 7,
+  "num": 24,
+  "q": "24. 머신 러닝 훈련 인프라 최적화와 관련하여, 한 대의 EC2 인스턴스에 있는 여러 개의 GPU 간에 고속으로 데이터를 주고받아 분산 훈련 성능을 극대화하기 위해 지원되는 AWS 네트워킹 기능은?",
+  "options": [
+   "Elastic Load Balancing (ELB)",
+   "AWS Direct Connect",
+   "Elastic Fabric Adapter (EFA)",
+   "Amazon API Gateway"
+  ],
+  "answer": 2,
+  "explanation": "Elastic Fabric Adapter(EFA)는 HPC 및 머신 러닝 분산 훈련 워크로드를 위해 매우 낮은 지연 시간과 높은 처리량의 노드 간 통신을 제공하는 EC2 인스턴스용 네트워크 인터페이스입니다."
+ },
+ {
+  "exam": 7,
+  "num": 28,
+  "q": "28. 기업이 직원들의 이직률(퇴사 여부)을 예측하는 머신 러닝 분류 모델을 구축했습니다. 하지만 모델의 평가 지표 중 '정밀도(Precision)'와 '재현율(Recall)'이 서로 상충(Trade-off)하는 관계에 있습니다. 만약 회사가 '이직할 가능성이 있는 직원을 단 한 명도 놓치고 싶지 않다(위음성을 최소화)'면 어떤 지표를 중점적으로 최적화해야 합니까?",
+  "options": [
+   "정밀도 (Precision)",
+   "재현율 (Recall)",
+   "정확도 (Accuracy)",
+   "특이도 (Specificity)"
+  ],
+  "answer": 1,
+  "explanation": "재현율(Recall)은 실제 정답(퇴사자) 중에서 모델이 찾아낸 비율을 의미합니다. 위음성(퇴사하는데 안 한다고 예측함)을 최소화하려면 재현율을 높여 다소 오람(정상 직원을 퇴사한다고 예측)이 있더라도 빠짐없이 식별해야 합니다."
+ },
+ {
+  "exam": 7,
+  "num": 29,
+  "q": "29. 애플리케이션에 텍스트-음성 변환(TTS) 기능을 추가하려고 합니다. Amazon Polly를 사용할 때, 뉴스를 읽는 듯한 자연스러운 억양과 감정이 풍부한 최고 품질의 사람 목소리를 생성하기 위해 선택해야 하는 음성 엔진은?",
+  "options": [
+   "Standard TTS",
+   "Neural TTS (NTTS)",
+   "Lexicon TTS",
+   "Voice ID"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Polly의 Neural TTS(신경망 텍스트 음성 변환) 엔진은 기계 학습을 심층적으로 활용하여 억양, 운율, 발음이 향상된, 가장 사람과 유사하고 자연스러운 최고 품질의 음성을 제공합니다."
+ },
+ {
+  "exam": 8,
+  "num": 6,
+  "q": "6. 방송국에서 대량의 아카이브 비디오를 분석하려고 합니다. 비디오 영상 내에서 장면 전환(Shot changes), 검은색 빈 화면(Black frames), 또는 오디오 무음 구간을 자동으로 식별하여 비디오 편집을 자동화할 수 있는 Amazon Rekognition Video의 기능은?",
+  "options": [
+   "객체 및 활동 감지 (Object and Activity Detection)",
+   "세그먼트 감지 (Segment Detection)",
+   "콘텐츠 조정 (Content Moderation)",
+   "비디오 라이브니스 감지 (Video Liveness Detection)"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Rekognition Video의 세그먼트 감지(Segment Detection) 기능은 방송사나 스트리밍 기업이 비디오의 기술적 큐(검은 프레임, 오디오 무음)와 샷 전환, 컬러바 등을 식별하여 마커를 삽입하고 편집을 돕습니다."
+ },
+ {
+  "exam": 8,
+  "num": 11,
+  "q": "11. Amazon SageMaker Feature Store는 기계 학습을 위한 특성(Feature)을 중앙에서 관리합니다. 이 서비스가 제공하는 두 가지 주요 스토리지 계층으로, 하나는 매우 짧은 지연 시간(밀리초)으로 실시간 추론에 사용되고, 다른 하나는 대규모 데이터 세트의 오프라인 모델 훈련 및 배치 추론에 사용되는 것은 각각 무엇입니까?",
+  "options": [
+   "인메모리 스토어와 디스크 스토어",
+   "온라인 스토어와 오프라인 스토어",
+   "핫 스토어와 콜드 스토어",
+   "퍼블릭 스토어와 프라이빗 스토어"
+  ],
+  "answer": 1,
+  "explanation": "SageMaker Feature Store는 실시간 애플리케이션의 지연 시간 요구 사항을 충족하기 위한 '온라인 스토어(Online Store)'와, 모델 훈련 및 과거 데이터 분석을 위한 '오프라인 스토어(Offline Store)'를 제공하여 데이터를 동기화합니다."
+ },
+ {
+  "exam": 8,
+  "num": 12,
+  "q": "12. 사용자가 대규모 언어 모델(LLM)에 의학적 조언을 구했을 때, 모델이 '저는 AI이며 의료 전문가가 아닙니다. 질병에 대한 진단은 의사와 상담하십시오.'라고 정해진 안전 문구를 출력하게 만들고 싶습니다. Amazon Bedrock에서 이러한 시스템 차원의 차단 규칙과 응답 메시지를 설정하는 기능은?",
+  "options": [
+   "Bedrock Knowledge Bases",
+   "Bedrock Agents",
+   "Bedrock Guardrails",
+   "Bedrock Model Evaluation"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Bedrock Guardrails를 사용하면 회사 정책 및 책임감 있는 AI 원칙에 따라 특정 주제(예: 의료 조언, 투자 조언)를 거부(Denied Topics)하도록 설정하고 맞춤형 차단 응답을 구성할 수 있습니다."
+ },
+ {
+  "exam": 8,
+  "num": 18,
+  "q": "18. AWS가 특정 AI 서비스(예: Amazon Rekognition, Amazon Textract)의 기능, 제약 사항, 개인정보 보호 및 공정성(Bias)에 대한 테스트 결과를 투명하게 공개하여, 고객이 책임감 있는 방식으로 AI를 배포할 수 있도록 돕는 리소스의 이름은 무엇입니까?",
+  "options": [
+   "AWS Well-Architected Framework",
+   "AWS AI Service Cards",
+   "AWS Trusted Advisor",
+   "AWS Artifact Reports"
+  ],
+  "answer": 1,
+  "explanation": "AWS AI Service Cards는 특정 AWS AI 서비스의 의도된 사용 사례, 시스템 설계 방식, 모델 성능 제약, 공정성 및 편향 완화에 대한 투명성 정보를 제공하는 공개 문서입니다."
+ },
+ {
+  "exam": 8,
+  "num": 19,
+  "q": "19. Amazon Lex 챗봇에서 사용자가 '피자 주문해 줘'라고 요청했을 때(의도 인식), 챗봇이 피자의 '크기', '토핑', '배달 날짜' 등의 필수 변수(Slot) 값을 아직 받지 못했다면, 사용자에게 다시 질문하여 이 값들을 채워나가는 프로세스를 무엇이라고 합니까?",
+  "options": [
+   "의도 확인 (Intent Confirmation)",
+   "프롬프트 주입 (Prompt Injection)",
+   "슬롯 도출 (Slot Elicitation)",
+   "폴백 라우팅 (Fallback Routing)"
+  ],
+  "answer": 2,
+  "explanation": "슬롯 도출(Slot Elicitation)은 Lex 챗봇이 특정 의도(Intent)를 완료하는 데 필요한 필수 데이터(Slot)가 누락되었을 때, 이를 수집하기 위해 사용자에게 자동으로 후속 질문을 던지는 과정입니다."
+ },
+ {
+  "exam": 9,
+  "num": 1,
+  "q": "1. Amazon Bedrock Knowledge Bases를 설정할 때, 텍스트 문서를 임베딩하여 벡터로 저장할 대상 데이터베이스(Vector Store)를 사용자가 명시적으로 지정하지 않으면, AWS가 기본적으로 생성하고 연결해 주는 서버리스 벡터 데이터베이스는 무엇입니까?",
+  "options": [
+   "Amazon DynamoDB",
+   "Amazon RDS for PostgreSQL",
+   "Amazon OpenSearch Serverless",
+   "Amazon ElastiCache"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Bedrock Knowledge Bases는 벡터 저장소로 Amazon OpenSearch Serverless, Pinecone, Redis Enterprise Cloud 등을 지원하며, 사용자가 지정하지 않을 경우 Amazon OpenSearch Serverless 벡터 검색 컬렉션을 자동으로 프로비저닝하여 관리합니다."
+ },
+ {
+  "exam": 9,
+  "num": 7,
+  "q": "7. 기계 학습 이진 분류 모델의 평가 지표 중, 정밀도(Precision)와 재현율(Recall)의 '조화 평균(Harmonic Mean)'을 계산하여 두 지표 중 하나에 치우치지 않고 모델의 전반적인 정확성을 평가하는 데 사용되는 지표는?",
+  "options": [
+   "ROC-AUC",
+   "F1 점수 (F1 Score)",
+   "평균 제곱 오차 (MSE)",
+   "혼동 행렬 (Confusion Matrix)"
+  ],
+  "answer": 1,
+  "explanation": "F1 점수(F1 Score)는 정밀도와 재현율의 조화 평균으로, 특히 데이터 클래스의 불균형이 심할 때(예: 정상 데이터가 압도적으로 많고 사기 데이터가 적을 때) 모델의 성능을 평가하는 가장 강력한 단일 지표입니다."
+ },
+ {
+  "exam": 9,
+  "num": 10,
+  "q": "10. Amazon Lex를 사용하여 항공편 예약 챗봇을 설계했습니다. 챗봇이 사용자로부터 출발지, 도착지, 날짜 등의 모든 필수 변수(Slot)를 성공적으로 수집한 후, 실제로 AWS Lambda 함수를 호출하여 항공권 예약 시스템에 데이터를 전달하고 예약을 확정하는 마지막 단계를 무엇이라고 합니까?",
+  "options": [
+   "초기화 및 검증 (Initialization and Validation)",
+   "의도 라우팅 (Intent Routing)",
+   "이행 (Fulfillment)",
+   "폴백 (Fallback)"
+  ],
+  "answer": 2,
+  "explanation": "Amazon Lex에서 이행(Fulfillment) 단계는 인텐트(Intent)를 처리하기 위한 모든 정보가 수집된 후, 실제로 비즈니스 로직(예: 예약 완료, 데이터베이스 저장)을 실행하는 최종 단계를 의미합니다."
+ },
+ {
+  "exam": 9,
+  "num": 11,
+  "q": "11. AWS의 AI 서비스 및 기능 중에서, 코드를 작성하는 개발자를 위해 IDE 내에서 통합 보안 취약점 스캔(정적 애플리케이션 보안 테스트, SAST)을 제공하고 수정 코드를 자동으로 제안하는 서비스는?",
+  "options": [
+   "Amazon Inspector",
+   "Amazon Q Developer",
+   "AWS CodeBuild",
+   "AWS Security Hub"
+  ],
+  "answer": 1,
+  "explanation": "Amazon Q Developer(구 CodeWhisperer)는 코드 자동 완성뿐만 아니라 개발 중인 프로젝트 코드에 대한 보안 스캔을 실행하여 하드코딩된 자격 증명이나 로직 취약점을 찾고 생성형 AI를 통해 수정안을 제안합니다."
+ },
+ {
+  "exam": 9,
+  "num": 16,
+  "q": "16. Amazon Personalize를 사용하여 새로운 영화 추천 시스템을 만들었습니다. 추천 결과가 너무 비슷한 장르(예: 액션 영화만 계속 추천)로만 구성되어 사용자가 지루함을 느끼는 '필터 버블(Filter Bubble)'에 갇혔습니다. Personalize에서 추천 항목의 다양성(Diversity)과 참신함을 높이기 위해 조절해야 하는 기능은?",
+  "options": [
+   "탐색 (Exploration) 가중치",
+   "온도 (Temperature)",
+   "아이템 팝업 (Item Pop-up)",
+   "배치 추론 (Batch Inference)"
+  ],
+  "answer": 0,
+  "explanation": "Amazon Personalize는 탐색(Exploration) 기능을 통해 사용자 상호 작용이 적은 새로운 항목이나 다양한 범주의 항목을 추천 결과에 일정 비율 포함시켜, 모델이 기존의 인기 항목만 계속 추천하는 것을 방지합니다."
+ },
+ {
+  "exam": 9,
+  "num": 22,
+  "q": "22. 개발자가 회사의 내부 데이터베이스를 쿼리하는 자연어 인터페이스를 구축하려고 합니다. 사용자가 \"지난 달 매출이 가장 높았던 지점은 어디야?\"라고 텍스트로 질문하면, 이를 올바른 SQL 쿼리문으로 변환(Text-to-SQL)하여 개발자에게 제안하는 데 가장 특화된 모델 기능은?",
+  "options": [
+   "Amazon Translate",
+   "Amazon Lex (기본 인텐트)",
+   "파운데이션 모델을 활용한 코드 생성 (예: Claude 3 또는 Q Developer)",
+   "Amazon Rekognition"
+  ],
+  "answer": 2,
+  "explanation": "자연어를 SQL이나 다른 프로그래밍 언어로 변환하는 작업은 대규모 언어 모델의 '코드 생성 및 번역' 기능을 활용하는 대표적인 생성형 AI 사용 사례입니다."
+ },
+ {
+  "exam": 10,
+  "num": 3,
+  "q": "3. 컴퓨터 비전의 한 분야로, 단순히 사물의 위치에 사각형(바운딩 박스)을 치는 것을 넘어, 이미지 내의 '모든 픽셀(Pixel)'이 어떤 객체(예: 도로, 사람, 자동차, 하늘)에 속하는지 픽셀 단위로 정확히 분할하여 분류하는 기술은 무엇입니까?",
+  "options": [
+   "객체 탐지 (Object Detection)",
+   "이미지 분류 (Image Classification)",
+   "시맨틱 분할 (Semantic Segmentation)",
+   "안면 인식 (Facial Recognition)"
+  ],
+  "answer": 2,
+  "explanation": "시맨틱 분할(Semantic Segmentation)은 자율 주행 자동차 등에서 이미지의 픽셀 하나하나를 특정 클래스로 분류하여 사물의 정확한 형태와 경계를 파악하는 고도화된 컴퓨터 비전 기술입니다."
+ },
+ {
+  "exam": 10,
+  "num": 5,
+  "q": "5. 회사가 Amazon SageMaker에 기계 학습 모델을 배포했습니다. 새 모델(버전 2)을 출시할 때 기존 모델(버전 1)과 동시에 엔드포인트에 배포하고, 전체 트래픽의 10%만 새 모델로 라우팅하여 실사용자의 반응을 테스트한 후 문제가 없으면 점진적으로 트래픽을 늘리려고 합니다. 이를 무엇이라고 합니까?",
+  "options": [
+   "데이터 편향 테스트",
+   "카나리 배포 (Canary Deployment) / 프로덕션 변형(A/B 테스트)",
+   "섀도우 배포 (Shadow Deployment)",
+   "블루/그린 배포"
+  ],
+  "answer": 1,
+  "explanation": "Amazon SageMaker는 동일한 엔드포인트 내에 여러 '프로덕션 변형(Production Variants)'을 호스팅하고 트래픽 비중(Weight)을 조절하여 A/B 테스트나 카나리 배포를 완벽하게 지원합니다."
+ }
+]
