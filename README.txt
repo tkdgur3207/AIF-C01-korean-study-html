@@ -4,14 +4,7 @@ AWS Certified AI Practitioner(AIF-C01) 시험 공부를 위한 한국어 자료�
 vicsz/aif-c01-study-notes의 README를 바탕으로 번역했으며,
 주요 기술 용어는 영문(한국어 뜻) 형식으로 표기했습니다.
 
-오답노트 사이트 바로가기
-
-https://claude.ai/artifact/3dXTZvHSCGV14wFwfescHm
-
-모의고사 3~10회 오답 56문항의 정답·오답 이유(이 학습노트 줄 번호 근거 + AWS 공식 문서),
-약점 주제별 학습, 틀린 문항만 다시 시험보기 기능이 있습니다.
-사이트 원본과 빌드 스크립트는 wrong-notes/ 폴더에 있습니다.
-(수정 후 wrong-notes 폴더에서 python3 build.py source-questions.json 실행)
+오답노트 사이트(모의고사 오답 해설): https://github.com/tkdgur3207/AIF-C01-wrong-notes
 
 파일 안내
 
@@ -23,9 +16,6 @@ https://claude.ai/artifact/3dXTZvHSCGV14wFwfescHm
 2. AIF-C01_한국어_학습노트.txt
    메모장 등에서 읽을 수 있는 UTF-8 텍스트 번역본입니다.
    넓은 표는 항목별 목록으로 표시했습니다.
-
-3. wrong-notes/
-   오답노트 사이트입니다. index.html을 브라우저로 직접 열어도 됩니다.
 
 번역 및 검증 방식
 
