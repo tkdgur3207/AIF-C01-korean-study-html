@@ -1,6 +1,6 @@
 # AIF-C01 한국어 학습 노트
 
-## 👉 [학습 노트 바로 보기 (클릭)](https://raw.githack.com/tkdgur3207/AIF-C01-korean-study-html/main/index.html)
+## 👉 [학습 노트 바로 보기 (클릭)](https://tkdgur3207.github.io/AIF-C01-korean-study-html/)
 
 AWS Certified AI Practitioner(AIF-C01) 시험 공부를 위한 한국어 자료입니다.
 vicsz/aif-c01-study-notes의 README를 바탕으로 번역했으며,
@@ -10,7 +10,7 @@ vicsz/aif-c01-study-notes의 README를 바탕으로 번역했으며,
 
 ## 파일 안내
 
-1. **[index.html](https://raw.githack.com/tkdgur3207/AIF-C01-korean-study-html/main/index.html)**
+1. **[index.html](https://tkdgur3207.github.io/AIF-C01-korean-study-html/)**
    목차 이동, 용어 강조, 비교표가 있는 HTML 학습 노트입니다.
    위 링크를 누르면 브라우저에서 바로 열립니다. 저장소를 내려받아 열면 인터넷 없이도 읽을 수 있습니다.
    Ctrl+F로 용어를 찾을 수 있으며, 문서의 인쇄 버튼으로 PDF 저장도 가능합니다.
